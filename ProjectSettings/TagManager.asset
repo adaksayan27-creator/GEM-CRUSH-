@@ -62,5 +62,8 @@ TagManager:
   - name: vfx
     uniqueID: 4075896371
     locked: 0
+  - name: New Layer 8
+    uniqueID: 1088054077
+    locked: 0
   m_RenderingLayers:
   - Default
